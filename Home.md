@@ -1,4 +1,4 @@
-# SWE 578 Project
+# SWE 573 Project
 This page has been created in order to monitor the full project week by week.
 ## Week 1 Assignment
 ### 1) What is Git?
