@@ -40,6 +40,18 @@ Figure 2. Learning Processes Stages
 
 Source: https://urbact.eu/step-step-we-go-structured-learning-about-implementation
 
+## Co-Learnign (Colloborative Learning)
+Unlike individual work, working in a group is called co-learning. This form of learning can be face-to-face or in the form of online forums and chat rooms. The advantages of this learning method are as follows;
+* Information and document sharing
+* Ability of group members to evaluate each other's ideas
+* Group members can follow each other's work
+* Ability of group members to share their experiences interactively
+* Provides faster and more effective learning as deficiencies can be answered by different group members who have knowledge about the subject.
+* Learning becomes more memorable.
+Optimum group sizes for co-learning are usually 3-5 people [1,2].  Unlike collective learning, in which group members develop parts of a project independently, within the scope of co-learning, group members can solve problems and develop projects in mutual interaction. Although there is a task assigning in co-learning, the parts prepared by the group members themselves can be helped by other group members, and the parts are merged at the end of the project with coordination among group members.
 
+Sources:https://en.wikipedia.org/wiki/Collaborative_learning
+[1] Lou, Y., Others. (1996)."Within-Class Grouping: A eta-Analysis". Review of Educational Research. 66(4), 423-58. 
+[2] Bruffee, Kenneth (1993). Collaborative Learning. Baltimore , MD: The Johns Hopkins University Press. pp. 28–51.
 
 
