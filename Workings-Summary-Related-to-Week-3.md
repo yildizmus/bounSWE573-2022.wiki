@@ -2,7 +2,7 @@
 
 Research has been done on learning and co-learning, and content has been prepared for questions and requirements for the establishment of a co-learning platform, which is the subject of the project.
 
-# Researche
+# Research
 
 ## Learning Stages
 
@@ -16,7 +16,9 @@ The phenomenon of 'driving a car' has been learned by experiencing the necessary
 If we have learned to drive and use it constantly, now the action has become automatic, it has turned into a habit, and even when we are not conscious, we can use the car easily because the subconscious is activated.
 
 Figure 1. Hierarchy Of Conscious Competence Learning Model
+
 ![](https://en.wikipedia.org/wiki/File:Competence_Hierarchy_adapted_from_Noel_Burch_by_Igor_Kokcharov.svg)
+![image](https://user-images.githubusercontent.com/43635270/159476468-ff87a587-593c-4712-9eee-3c58d8519c60.png)
 
 Source: https://en.wikipedia.org/wiki/Four_stages_of_competence
 
