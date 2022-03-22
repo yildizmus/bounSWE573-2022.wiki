@@ -22,5 +22,24 @@ Figure 1. Hierarchy Of Conscious Competence Learning Model
 
 Source: https://en.wikipedia.org/wiki/Four_stages_of_competence
 
+## Learning Processes Stages
+
+### Stage 1) Understanding Implementation Concepts
+Grasping the conceptual part and understanding that thinking about implementation is essentially different to thinking about Policy: about the difference between the WHAT and the HOW and that there are specific types of challenges faced during implementation. Appreciate that we can consider them both as distinct disciplines in their own right, requiring different approaches, skills and mindset. (this is what we talked about at the beginning of this post).
+### Stage 2) Understanding Implementation Practice
+Breaking down the HOW into meaningful chunks, so we understand the challenges that are faced and the different aspects of HOW things are successfully implemented (i.e. the approaches and capabilities used and what they mean, what they consist of, how they work or are applied). For Stay Tuned, we devised a set of Implementation Themes, each with its own set of capabilities. Possessing or improving capability in these areas improves our ability to implement actions successfully.
+### Stage 3) Understanding Your Implementation Ability
+Assessing ourselves and how well we perform in terms of the capabilities needed for implementation (i.e. how we rate against the competencies, the skills, knowledge, methods, experience required.)
+Building a picture of our skills and abilities so we understand our strengths and our gaps, where we need to develop our capabilities.
+### Stage 4) Developing Your Implementation Ability
+Building on the Implementation Themes where our capabilities are strong – securing and systematising the practice. Developing our capabilities for areas where we’re less strong – acquiring and embedding new skills & methods.
+### Stage 5) Continuously Improving Your Implementation Ability
+Establishing systematic learning loops and processes to constantly challenge current practice and improve the way in which we implement projects on a local/city level. A deliberate and structured approach to make sure we continuously learn and improve our practice.
+Figure 2. Learning Processes Stages
+![image](https://user-images.githubusercontent.com/43635270/159511804-d154f2e8-e644-46be-bd9e-c06ec6035279.png)
+
+Source: https://urbact.eu/step-step-we-go-structured-learning-about-implementation
+
+
 
 
