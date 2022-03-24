@@ -73,8 +73,11 @@ A web-based co-learning platform will be established within the scope of the pro
 * Gaining rights
 * Creating a space (space modes)
 * Searching for a topic or searching for a member
+
 ## Sections of the Projects
+
 **Q.1) Which information will be mandatory and which information will be optional while signing up? How to activate the membership account?**
+
 **1) Membership**
 As membership information, name-surname, at least 5 fields of interest and maximum 20 fields are selected and e-mail address information is entered and membership is made. Then, the member account is activated by e-mail verification. All membership information, login and logout times, unsuccessful login attempts will be kept in the system.
 The user's profile picture, year of birth, address, workplace and occupation information are optionally included.
