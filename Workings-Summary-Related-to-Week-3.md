@@ -114,7 +114,7 @@ Creator of the space can optionally set roles. These roles are moderator, resear
 **5) Creating Co-Learning Spaces**
 
 Members can create Co-Learning Spaces (sub pages). In order for these spaces to be created, the member's must have sufficient space creating rights. Users with this right can create Co-Learning Spaces within the limits below.
-In order to create a space, it is mandatory to define the problem with at least 5 keywords and not exceeding 1000 characters. Uploading documents, pictures, audios and videos is optional.
+
 |     Materials                |     Place                      |     Optional   /Mandatory    |     Limitations             |     Formats                          |
 |------------------------------|--------------------------------|------------------------------|-----------------------------|--------------------------------------|
 |     Keywords                 |     body of the page           |     M                        |     Minimum 5               |     -                                |
@@ -123,6 +123,11 @@ In order to create a space, it is mandatory to define the problem with at least 
 |     Pictures                 |     attached to   the space    |     0                        |     Maximum 10 MB           |     JPG, TIF,   PNG, and GIF         |
 |     Audio                    |     attached to   the space    |     O                        |     Maximum 100   MB        |     Mp3, AAC,   FLAC, OGG, or WMA    |
 |     Videos                   |     attached to   the space    |     O                        |     Maximum 1 GB            |     Mp4, mov,   avi, wmv             
+
+In order to create a space, it is mandatory to define the problem with at least 5 keywords and not exceeding 1000 characters. Uploading documents, pictures, audios and videos is optional.
+
+![image](https://user-images.githubusercontent.com/43635270/159897746-84ea6a3e-47dc-4984-becb-ba9615f20a4c.png)
+
 
 **Q.6) What will be the Co-Learning Space modes?**
 
