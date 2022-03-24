@@ -104,15 +104,29 @@ Members can rate each other after the completion of their work in the co-learnin
 
 
 **Q.4) What types of roles will be within the scope of the platform?**
+
 **4) Roles**
+
 Creator of the space can optionally set roles. These roles are moderator, researcher, writer, commenter, practitioner, instructor or other roles determined by the owner and group members.
+
 **Q.5) What content and information will need to be entered when creating co-learning spaces, which of these information will be mandatory and which will be optional?**
+
 **5) Creating Co-Learning Spaces**
+
 Members can create Co-Learning Spaces (sub pages). In order for these spaces to be created, the member's must have sufficient space creating rights. Users with this right can create Co-Learning Spaces within the limits below.
 In order to create a space, it is mandatory to define the problem with at least 5 keywords and not exceeding 1000 characters. Uploading documents, pictures, audios and videos is optional.
-
+|     Materials                |     Place                      |     Optional   /Mandatory    |     Limitations             |     Formats                          |
+|------------------------------|--------------------------------|------------------------------|-----------------------------|--------------------------------------|
+|     Keywords                 |     body of the page           |     M                        |     Minimum 5               |     -                                |
+|     Problem definition       |     body of the page           |     M                        |     Maximum 1000   char.    |     -                                |
+|     Documents                |     attached to   the space    |     O                        |     Maximum 1 MB            |     .txt, .doc, .xls,   .pdf         |
+|     Pictures                 |     attached to   the space    |     0                        |     Maximum 10 MB           |     JPG, TIF,   PNG, and GIF         |
+|     Audio                    |     attached to   the space    |     O                        |     Maximum 100   MB        |     Mp3, AAC,   FLAC, OGG, or WMA    |
+|     Videos                   |     attached to   the space    |     O                        |     Maximum 1 GB            |     Mp4, mov,   avi, wmv             |
 **Q.6) What will be the Co-Learning Space modes?**
+
 **6) Co-Learning Space Modes**
+
 The space creation process is in 3 stages.
 **I. Space Creation:** Users with space creation rights can define the problem with at least 5 keywords and maximum 1000 words and can create a space by choosing the required time for the co-learning to start.
 **ii. Pending Mode:** After the space is defined as a subpage, participants are expected to participate in the space created for the selected period of time. This period can be 1 day, 1 week or 1 month. During this period, at least 2 and at most 8 users are expected to join the created space. If there are not enough participants within the selected period, the created space is automatically deleted by the system with all its content.
