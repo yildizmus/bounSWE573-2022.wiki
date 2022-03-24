@@ -79,15 +79,30 @@ A web-based co-learning platform will be established within the scope of the pro
 **Q.1) Which information will be mandatory and which information will be optional while signing up? How to activate the membership account?**
 
 **1) Membership**
+
 As membership information, name-surname, at least 5 fields of interest and maximum 20 fields are selected and e-mail address information is entered and membership is made. Then, the member account is activated by e-mail verification. All membership information, login and logout times, unsuccessful login attempts will be kept in the system.
 The user's profile picture, year of birth, address, workplace and occupation information are optionally included.
+
 **Q.2) How does the member rates other members, what stats will be given about the rates, where will these rates be used?**
+
 **2) Member Accounts**
+
 In-group and out-group members will be able to rate each other, and the data regarding the rates given (total, average, standard deviation, 5% outliers) will be found in the members' accounts. Apart from these, there will also be information about the space created and participated. These will be viewable under member profile pages. Members will be able to view their weekly questioning and member invitation rights on their profile pages according their average rates.
+
 **Q.3) What will be provided to the members within the scope of the rewarding mechanism, how will this mechanism work, will the rewards be given virtually?**
+
 **3) Rewards**
+
 Members can rate each other after the completion of their work in the co-learning space they have created. In addition, if the content related to the work provided in the co-learning space is prepared properly, it can be graded by the participants who will review this content later. The final rates of the members are determined by the weighted average of in-group and out-group rating as 0.70% and 30%, respectively. Grades will be given as integers 0, 1, 2, 3, 4, 5 in the form of Likert scale. Virtual resources will be allocated to the members as follows, within the framework of the rates given by the members.
-Points (Stars)	Co-Learning Space Creating Right	Inivitation Sending Right	Multipliers for Attachment Size
+
+|Points (Stars-Badges)	| Co-Learning Space Creating Right|Inivitation Sending Right	|Multipliers for Attachment Size|
+New User 	1 per week	10 per week	1
+< 3.0	1 per week	10 per week	1
+>=3.0 and < 4.0	5 per week	50 per week	2
+>=4.0 and < 5.0	10 per week	100 per week	5
+
+
+
 
 **Q.4) What types of roles will be within the scope of the platform?**
 **4) Roles**
