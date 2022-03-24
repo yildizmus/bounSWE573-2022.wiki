@@ -95,13 +95,12 @@ In-group and out-group members will be able to rate each other, and the data reg
 
 Members can rate each other after the completion of their work in the co-learning space they have created. In addition, if the content related to the work provided in the co-learning space is prepared properly, it can be graded by the participants who will review this content later. The final rates of the members are determined by the weighted average of in-group and out-group rating as 0.70% and 30%, respectively. Grades will be given as integers 0, 1, 2, 3, 4, 5 in the form of Likert scale. Virtual resources will be allocated to the members as follows, within the framework of the rates given by the members.
 
-
-New User 	1 per week	10 per week	1
-< 3.0	1 per week	10 per week	1
->=3.0 and < 4.0	5 per week	50 per week	2
->=4.0 and < 5.0	10 per week	100 per week	5
-
-`|Points (Stars-Badges)	| Co-Learning Space Creating Right|Inivitation Sending Right	|Multipliers for Attachment Size|`
+|     Points (Stars)     |     Co-Learning Space Creating Right    |     Inivitation Sending Right    |     Multipliers for Attachment Size    |
+|------------------------|-----------------------------------------|----------------------------------|----------------------------------------|
+|     New User           |     1 per week                          |     10 per week                  |     1                                  |
+|     < 3.0              |     1 per week                          |     10 per week                  |     1                                  |
+|     >=3.0 and < 4.0    |     5 per week                          |     50 per week                  |     2                                  |
+|     >=4.0 and < 5.0    |     10 per week                         |     100 per week                 |     5                                  |
 
 
 **Q.4) What types of roles will be within the scope of the platform?**
