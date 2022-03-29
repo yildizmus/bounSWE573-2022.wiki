@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/43635270/160578853-40689d9c-f87e-4c85-987f-4083487bf9eb.png)
 # Space Status= Waiting for Participation Mode
 ![image](https://user-images.githubusercontent.com/43635270/160579393-32288073-2e01-467b-a79a-6447d945e840.png)
-# Space Status= Co-Learning
+# Space Status= Co-Learning Mode
 ![image](https://user-images.githubusercontent.com/43635270/160579464-3db64b6e-f8c9-4829-84c6-e0a15e22f58f.png)
 # User Account=Ratings
 ![image](https://user-images.githubusercontent.com/43635270/160579934-b1120c07-f705-4a8e-b893-b708afb83f5b.png)
