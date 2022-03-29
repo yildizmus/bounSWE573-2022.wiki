@@ -1,7 +1,7 @@
 # Home Page# 
 ![image](https://user-images.githubusercontent.com/43635270/160577987-8c43a4fa-7e2e-477a-a32a-a3a61bba4121.png)
 # Sign-up
-![image](https://user-images.githubusercontent.com/43635270/160578168-6a167922-f16a-4a10-8076-00b56ce115d6.png)
+![image](https://user-images.githubusercontent.com/43635270/160578999-5b4c6f22-cd3e-4793-9ea3-3efbcf463dab.png)
 # Sign-in
 ![image](https://user-images.githubusercontent.com/43635270/160578425-7593ebf8-0323-43bf-a36a-094a6cc07c0a.png)
 # Space (logout)
