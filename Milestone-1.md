@@ -1,4 +1,3 @@
-Milestone 1# 
 Milestone 1 was submitted.  Content from previous assigments has been updated as part of Milestone 2. Only UML diagrams and Project Plan included in Milestone 1 are given below.
 
 ## UML Diagrams
