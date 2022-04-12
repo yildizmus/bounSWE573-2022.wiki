@@ -2,7 +2,9 @@
 http://127.0.0.1:8000
 
 # URIs of the most significant 2 issues
+
 http://127.0.0.1:8000/about
+
 http://127.0.0.1:8000/admin
 
 # Screenshot of the application after you have created some content.
